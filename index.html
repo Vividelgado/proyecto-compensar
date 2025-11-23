@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mi Proyecto Web – UCompensar</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <span class="logo">Viviana Delgado</span>
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyecto">Mi proyecto</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-content">
+        <div>
+          <h1>Bienvenido a mi sitio web</h1>
+          <p>
+            Este sitio fue creado como parte del curso
+            <strong>Introducción a los Lenguajes de Internet</strong>.
+          </p>
+          <button class="btn-primary">Ver mi proyecto</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <h2>Sobre mí</h2>
+        <p>
+          Hola, soy <strong>Viviana Delgado</strong>, estudiante de Ingeniería de
+          Software. Me gusta el desarrollo web y crear interfaces dinámicas y
+          personalizadas para los clientes.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROYECTO -->
+    <section id="proyecto" class="section section-alt">
+      <div class="container grid-2">
+        <div>
+          <h2>Mi proyecto</h2>
+          <p>
+            Este sitio fue construido usando <strong>HTML, CSS y JavaScript</strong>.
+            El objetivo es practicar un diseño minimalista con buena experiencia de usuario.
+          </p>
+          <ul class="feature-list">
+            <li>Diseño limpio y centrado en el contenido.</li>
+            <li>Navegación clara entre secciones.</li>
+            <li>Formulario de contacto simple y usable.</li>
+          </ul>
+        </div>
+        <article class="card">
+          <img src="img/imagen-cliente.jpeg" alt="Foto inspiradora del proyecto" />
+          <h3>Mi Experiencia Laboral</h3>
+          <p>
+            Este sitio web fue desarrollado como una propuesta de interfaz para Westland, empresa de calzado industrial, con el objetivo de demostrar una experiencia profesional, moderna y orientada al usuario.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <h2>Contacto</h2>
+        <p>Si quieres contactarme, completa el siguiente formulario:</p>
+        <form class="form">
+          <div class="form-group">
+            <label for="nombre">Tu nombre</label>
+            <input id="nombre" type="text" placeholder="Escribe tu nombre" />
+          </div>
+          <div class="form-group">
+            <label for="correo">Tu correo</label>
+            <input id="correo" type="email" placeholder="nombre@correo.com" />
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" rows="4" placeholder="¿En qué puedo ayudarte?"></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© 2025 – Estudiante: Viviana Delgado – Proyecto académico UCompensar</small>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
